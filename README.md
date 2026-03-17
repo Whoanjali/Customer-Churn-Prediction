@@ -56,4 +56,13 @@ Customer-Churn/
 
 📸 Screenshots
 
-(Add screenshots of model output, confusion matrix, and Streamlit app here)
+🔹 Streamlit Application
+
+![alt text](image.png)
+
+
+🔹 Model Evaluation
+
+![alt text](images/confusion_matrix.png)
+
+
